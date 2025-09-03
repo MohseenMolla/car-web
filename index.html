@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>765LT — Animated Car Hero</title>
+  <meta name="description" content="McLaren-like animated hero with rounded rotating car, neon text and thumbnails. HTML/CSS/JS only." />
+  
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <div class="wrap">
+    <video autoplay muted loop playsinline class="wrap-video" id="bgVideo">
+      <source src="asset/videos/mclaren-1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <header>
+      <div class="brand"><span class="logo">M</span><span>McLAREN<span style="opacity:.28;margin-left:6px;font-weight:600">Studio</span></span></div>
+      <nav>
+        <a href="#">Models</a>
+        <a href="#">Gallery</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <div class="kicker">2018 - 2023</div>
+        <h1 class="title"><span class="highlight">McLAREN</span></h1>
+        <div class="model">765LT SPIDER</div>
+        <p class="desc">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Id dolor doloribus repellendus neque .</p>
+        <div class="cta-row">
+          <button class="btn" id="enquire">ENQUIRE</button>
+          <button class="btn ghost" id="specs">VIEW SPECS</button>
+        </div>
+        <div class="video-links">
+  <a href="#" data-video="asset/videos/mclaren-1.mp4">
+    <img src="asset/cars/mclaren-1.jpg" alt="Model 1">
+  </a>
+  <a href="#" data-video="asset/videos/mclaren-2.mp4">
+    <img src="asset/cars/mclaren-2.jpg" alt="Model 2">
+  </a>
+  <a href="#" data-video="asset/videos/mclaren-3.mp4">
+    <img src="asset/cars/mclaren-3.jpeg" alt="Model 3">
+  </a>
+  <a href="#" data-video="asset/videos/mclaren-4.mp4">
+    <img src="asset/cars/mclaren-4.jpeg" alt="Model 3">
+  </a>
+  
+</div>
+
+      </div>
+
+      <div class="socials">
+        <a href="#"><i class="ri-facebook-fill"></i></a>
+        <a href="#"><i class="ri-youtube-fill"></i></a>
+        <a href="#"><i class="ri-instagram-line"></i></a>
+      </div>
+    </main>
+
+    <footer>
+      © <span id="yr"></span> McLAREN Studio — Crafted with → HTML • CSS • JS
+    </footer>
+  </div>
+
+ <script src="script.js"></script>
+</body>
+</html>
